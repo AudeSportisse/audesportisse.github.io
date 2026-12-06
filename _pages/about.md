@@ -7,7 +7,7 @@ redirect_from:
   - /about/
   - /about.html
 ---
-Since October 2024, I am a CNRS researcher in the [APTIKAL](https://lig-aptikal.imag.fr/) team of the Computer Science Laboratory of Grenoble [LIG](https://www.liglab.fr/en).
+Since October 2024, I have been a CNRS researcher in the [APTIKAL](https://lig-aptikal.imag.fr/) team of the Computer Science Laboratory of Grenoble [LIG](https://www.liglab.fr/en).
 
 From October 2023 to the end of Septembrer 2024, I was a junior fellow in [Efelia Côte d'Azur](https://univ-cotedazur.fr/efelia-cote-dazur).
 
