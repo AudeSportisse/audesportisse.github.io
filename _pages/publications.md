@@ -9,20 +9,38 @@ author_profile: true
 
 ## Working papers
 
+**Semi-supervised learning review: from methodology to application for real-world**
+H. Schmutz, L. Boitteau, H. Senetaire, A. Gensse, Q. Oliveau, P.-A. Mattei, *A. Sportisse*
+
+**Amortized Variational Inference for Logistic Regression with Missing Covariates**
+M Cherifi, *Aude Sportisse*, Xujia Zhu, Mohammed Nabil El Korso, Ammar Mesloub
+**Under revision in Statistics and Computing**
+[paper](https://arxiv.org/pdf/2603.21244)
+
 **Fed-MIWAE: Federated Imputation of Incomplete Data via Deep Generative Models**  
 Irene Balelli, *Aude Sportisse*, Francesco Cremonesi, Pierre-Alexandre Mattei, Marco Lorenzi  
 [paper](https://arxiv.org/abs/2304.08054)
 [code](https://github.com/AudeSportisse/fedbiomed)
 
+## Publications
+
+**JEPAMatch: Geometric Representation Shaping for Semi-Supervised Learning**
+Ali Aghababaei-Harandi, *Aude Sportisse*, Massih-Reza Amini
+**Joint European Conference on Machine Learning and Knowledge Discovery in Databases, ECML PKDD 2026**
+[paper](https://arxiv.org/pdf/2604.21046)
+
+**Missing Data in Signal Processing and Machine Learning: Models, methods, and modern approaches**
+Alexandre Hippert-Ferrer, *Aude Sportisse*, Amirhossein Javaheri, Mohammed Nabil El Korso, Daniel P Palomar
+IEEE Signal Processing Magazine
+[paper](https://arxiv.org/pdf/2506.01696)
+
 **Model-based Clustering with Missing Not At Random Data**  
 *Aude Sportisse*, Christophe Biernacki, Claire Boyer, Julie Josse, Matthieu Marbac, Gilles Celeux, Fabien Laporte  
+**Statistics and Computing, 2024**
 [paper](https://hal.science/hal-03494674)
 [accompagnying note (new)](https://hal.science/hal-04358192)
 [code](https://github.com/AudeSportisse/Clustering-MNAR)
 [slides](/files/Slides_Maasai_seminar_Clustering)
-
-
-## Publications
 
 **Are labels informative in semi-supervised learning? Estimating and leveraging the missing-data mechanism.**   
 *Aude Sportisse*, Hugo Schmutz, Olivier Humbert, Charles Bouveyron, Pierre-Alexandre Mattei  
@@ -69,3 +87,4 @@ Pascaline Descloux, Claire Boyer, Julie Josse, *Aude Sportisse*, Sylvain Sardy
 [paper](https://arxiv.org/abs/1812.11409)
 [code](https://github.com/AudeSportisse/stat)
 [slides](/files/Dagstat2019_Sportisse.pdf)
+
