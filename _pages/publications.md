@@ -31,7 +31,7 @@ Ali Aghababaei-Harandi, *Aude Sportisse*, Massih-Reza Amini
 
 **Missing Data in Signal Processing and Machine Learning: Models, methods, and modern approaches**  
 Alexandre Hippert-Ferrer, *Aude Sportisse*, Amirhossein Javaheri, Mohammed Nabil El Korso, Daniel P Palomar
-IEEE Signal Processing Magazine
+**IEEE Signal Processing Magazine 2026**
 [paper](https://arxiv.org/pdf/2506.01696)
 
 **Model-based Clustering with Missing Not At Random Data**  
