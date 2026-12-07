@@ -9,27 +9,27 @@ author_profile: true
 
 ## Working papers
 
-**Semi-supervised learning review: from methodology to application for real-world** 
+**Semi-supervised learning review: from methodology to application for real-world**  
 H. Schmutz, L. Boitteau, H. Senetaire, A. Gensse, Q. Oliveau, P.-A. Mattei, *A. Sportisse*
 
-**Amortized Variational Inference for Logistic Regression with Missing Covariates**
+**Amortized Variational Inference for Logistic Regression with Missing Covariates**  
 M Cherifi, *Aude Sportisse*, Xujia Zhu, Mohammed Nabil El Korso, Ammar Mesloub
 **Under revision in Statistics and Computing**
 [paper](https://arxiv.org/pdf/2603.21244)
 
-**Fed-MIWAE: Federated Imputation of Incomplete Data via Deep Generative Models**  
+**Fed-MIWAE: Federated Imputation of Incomplete Data via Deep Generative Models**   
 Irene Balelli, *Aude Sportisse*, Francesco Cremonesi, Pierre-Alexandre Mattei, Marco Lorenzi  
 [paper](https://arxiv.org/abs/2304.08054)
 [code](https://github.com/AudeSportisse/fedbiomed)
 
 ## Publications
 
-**JEPAMatch: Geometric Representation Shaping for Semi-Supervised Learning**
+**JEPAMatch: Geometric Representation Shaping for Semi-Supervised Learning**  
 Ali Aghababaei-Harandi, *Aude Sportisse*, Massih-Reza Amini
 **Joint European Conference on Machine Learning and Knowledge Discovery in Databases, ECML PKDD 2026**
 [paper](https://arxiv.org/pdf/2604.21046)
 
-**Missing Data in Signal Processing and Machine Learning: Models, methods, and modern approaches**
+**Missing Data in Signal Processing and Machine Learning: Models, methods, and modern approaches**  
 Alexandre Hippert-Ferrer, *Aude Sportisse*, Amirhossein Javaheri, Mohammed Nabil El Korso, Daniel P Palomar
 IEEE Signal Processing Magazine
 [paper](https://arxiv.org/pdf/2506.01696)
