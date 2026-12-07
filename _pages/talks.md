@@ -9,14 +9,14 @@ redirect_from:
 
 {% include base_path %}
 
-* [Generative methods for handling missing data: From PCA to deep learning]
+* Generative methods for handling missing data: From PCA to deep learning
   + January 29. 2026, [Statistical Methods for Post Genomic Data](https://smpgd2026.sciencesconf.org/)
   + Summer school on generative models, Sophia Antipolis [GeMSS 2025](https://gemss.ai/2025/)
  
-* [Overview and Benchmarking of Deep Semi-Supervised Learning Techniques]
+* Overview and Benchmarking of Deep Semi-Supervised Learning Techniques
   + December 2025, International Conference on Statistics and Data Science [Travel award](\href{https://sites.google.com/view/ims-icsds2025/travel-awards_1?authuser=0}), Sevilla (Spain)
 
-* [Challenges raised by Missing Not At Random values]
+* Challenges raised by Missing Not At Random values
   + November 17. 2025, [GT RECAST](https://gt-recast.github.io/events/2025-11-17.html)
   + June 2024, MIA Seminar, Agro Campus, Paris-Saclay 
   + March 22. 2024, Statistics seminar at Camille Jordan Institute, Grenoble
