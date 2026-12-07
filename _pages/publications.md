@@ -9,7 +9,8 @@ author_profile: true
 
 ## Working papers
 
-**Semi-supervised learning review: from methodology to application for real-world**
+**Semi-supervised learning review: from methodology to application for real-world** 
+
 H. Schmutz, L. Boitteau, H. Senetaire, A. Gensse, Q. Oliveau, P.-A. Mattei, *A. Sportisse*
 
 **Amortized Variational Inference for Logistic Regression with Missing Covariates**
