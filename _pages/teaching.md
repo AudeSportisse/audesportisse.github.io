@@ -11,7 +11,9 @@ redirect_from:
 
 ## Teaching materials
 
-* 2026 (autumn): **Mathematical foundations of ML**, Ensimag, lecturer
+* 2026 (winter): **Introduction to neural networks**, University Grenoble Alpes, co-lecturer
+
+* 2026 (autumn): **Mathematical foundations of ML**, Ensimag, co-lecturer
   + Unsupervised and semi-supervised learning
     - [Slides v1](/files/Slides_part1_Unsupervised_SemiSupervised_Learning.pdf)
     - [Slides v2](/files/Slides_part2_Unsupervised_SemiSupervised_Learning.pdf)
@@ -19,9 +21,15 @@ redirect_from:
     - [Notebook](/files/Notebook_part1_Unsupervised_SemiSupervised_Learning.ipynb)
     - [Notebook correction](/files/Notebook_correction_part1_Unsupervised_SemiSupervised_Learning.ipynb)
     - [Small project](/files/Notebook_part2_smallproject.ipynb)
-    
+  
 
 ## Past teaching activities
+
+* 2024, 2025: **Introduction to neural networks**, University Grenoble Alpes, co-lecturer
+
+* 2024, 2025: **Mathematical foundations of ML**, Semi-supervised learning, Ensimag, co-lecturer
+
+* 2024, 2025: **Probabilities for computer science**, Ensimag (M1 students), teaching assistant
 
 * 2023 (autumn): **Introduction à l'intelligence artificielle**, Université Côte d'Azur, lecturer
   + *Pour les biologistes*
