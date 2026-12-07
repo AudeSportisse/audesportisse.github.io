@@ -17,7 +17,3 @@ My PhD thesis (2018-2021) in Applied Mathematics was supervised by [Claire Boyer
 
 The goal of this PhD thesis was to propose new statistical methods to handle missing values in several supervised and unsupervised machine learning scenarios, particularly when the data can be Missing Not At Random (MNAR), i.e. when the unavailability of values depends on the missing values themselves and values of other variables. We have considered low-rank models (fixed and PPCA), online linear regression using SGD and model-based clustering.
 
-# News
-
-* **Resource website on missing values**: I am still maintaining **our platform on missing values** [R-miss-tastic](https://rmisstastic.netlify.app/), do not hesitate to contact me if you have questions or if you want to contribute ! It is an on-going and collaborative project !
-
