@@ -14,7 +14,7 @@ redirect_from:
 
 ## Interns
 
-* Supervision of Thomas Khallouf (Master 2 student, University of Toulouse) on handling missing data, collaboration with the start-up iMind.
+* April-July 2025: Supervision of Thomas Khallouf (Master 2 student, University of Toulouse) on handling missing data, collaboration with the start-up iMind.
 * May-September 2025: Supervision of Zahra Kanani (Master 2 student, UGA) on semi-supervised learning and domain adaptation
 * March-August 2025: Supervision of Soheïl Mecheloukh (Master 2 student, UGA) on handling missing values with low-rank models
 * March-June 2025: Supervision of Estelle Long-Merle (Master 1 student, UGA) on optimisation of the pseudo-labelling threshold in deep semi-supervised learning
