@@ -14,7 +14,7 @@ H. Schmutz, L. Boitteau, H. Senetaire, A. Gensse, Q. Oliveau, P.-A. Mattei, *A. 
 
 **Amortized Variational Inference for Logistic Regression with Missing Covariates**  
 M Cherifi, *Aude Sportisse*, Xujia Zhu, Mohammed Nabil El Korso, Ammar Mesloub  
-**Under revision in Statistics and Computing**
+**Under revision in Statistics and Computing**  
 [paper](https://arxiv.org/pdf/2603.21244)
 
 **Fed-MIWAE: Federated Imputation of Incomplete Data via Deep Generative Models**   
@@ -26,17 +26,17 @@ Irene Balelli, *Aude Sportisse*, Francesco Cremonesi, Pierre-Alexandre Mattei, M
 
 **JEPAMatch: Geometric Representation Shaping for Semi-Supervised Learning**  
 Ali Aghababaei-Harandi, *Aude Sportisse*, Massih-Reza Amini  
-**Joint European Conference on Machine Learning and Knowledge Discovery in Databases, ECML PKDD 2026**
+**Joint European Conference on Machine Learning and Knowledge Discovery in Databases, ECML PKDD 2026**  
 [paper](https://arxiv.org/pdf/2604.21046)
 
 **Missing Data in Signal Processing and Machine Learning: Models, methods, and modern approaches**  
 Alexandre Hippert-Ferrer, *Aude Sportisse*, Amirhossein Javaheri, Mohammed Nabil El Korso, Daniel P Palomar  
-**IEEE Signal Processing Magazine 2026**
+**IEEE Signal Processing Magazine 2026**  
 [paper](https://arxiv.org/pdf/2506.01696)
 
 **Model-based Clustering with Missing Not At Random Data**  
 *Aude Sportisse*, Christophe Biernacki, Claire Boyer, Julie Josse, Matthieu Marbac, Gilles Celeux, Fabien Laporte  
-**Statistics and Computing, 2024**
+**Statistics and Computing, 2024**  
 [paper](https://hal.science/hal-03494674)
 [accompagnying note (new)](https://hal.science/hal-04358192)
 [code](https://github.com/AudeSportisse/Clustering-MNAR)
