@@ -13,7 +13,7 @@ author_profile: true
 H. Schmutz, L. Boitteau, H. Senetaire, A. Gensse, Q. Oliveau, P.-A. Mattei, *A. Sportisse*
 
 **Amortized Variational Inference for Logistic Regression with Missing Covariates**  
-M Cherifi, *Aude Sportisse*, Xujia Zhu, Mohammed Nabil El Korso, Ammar Mesloub
+M Cherifi, *Aude Sportisse*, Xujia Zhu, Mohammed Nabil El Korso, Ammar Mesloub  
 **Under revision in Statistics and Computing**
 [paper](https://arxiv.org/pdf/2603.21244)
 
@@ -25,12 +25,12 @@ Irene Balelli, *Aude Sportisse*, Francesco Cremonesi, Pierre-Alexandre Mattei, M
 ## Publications
 
 **JEPAMatch: Geometric Representation Shaping for Semi-Supervised Learning**  
-Ali Aghababaei-Harandi, *Aude Sportisse*, Massih-Reza Amini
+Ali Aghababaei-Harandi, *Aude Sportisse*, Massih-Reza Amini  
 **Joint European Conference on Machine Learning and Knowledge Discovery in Databases, ECML PKDD 2026**
 [paper](https://arxiv.org/pdf/2604.21046)
 
 **Missing Data in Signal Processing and Machine Learning: Models, methods, and modern approaches**  
-Alexandre Hippert-Ferrer, *Aude Sportisse*, Amirhossein Javaheri, Mohammed Nabil El Korso, Daniel P Palomar
+Alexandre Hippert-Ferrer, *Aude Sportisse*, Amirhossein Javaheri, Mohammed Nabil El Korso, Daniel P Palomar  
 **IEEE Signal Processing Magazine 2026**
 [paper](https://arxiv.org/pdf/2506.01696)
 
